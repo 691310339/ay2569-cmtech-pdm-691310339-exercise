@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+	<h2>Shopping Cart</h2>
+	<p id="demoOparators"></p>
+<script>
+	let price = 20;
+	let quantity = 3;
+
+//step 1 : multiply the price by the quantity
+	let total = price * quantity;
+
+//step 2 : add 5 for shipping
+	total += 5;
+
+//step 3 : compare the total with 50
+	let isBig = total>50;
+
+//step 4 : show the result
+	document.getElementById("demoOparators").innerHTML = "total: " + total + ", big order :" + isBig;
+
+</script>
+</body>
+</html>
